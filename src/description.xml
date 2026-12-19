@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<description xmlns="http://openoffice.org/extensions/description/2006" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:d="http://openoffice.org/extensions/description/2006" xmlns:l="http://libreoffice.org/extensions/description/2011">
+  <identifier value="com.unirateapi.calc"/>
+  <version value="0.1.0"/>
+  <display-name><name lang="en">UniRate currency functions for Calc</name></display-name>
+  <publisher><name xlink:href="https://unirateapi.com" lang="en">UniRate API</name></publisher>
+  <dependencies><l:LibreOffice-minimal-version value="7.0" d:name="LibreOffice 7.0"/></dependencies>
+  <extension-description><src xlink:href="description-en.txt" lang="en"/></extension-description>
+</description>

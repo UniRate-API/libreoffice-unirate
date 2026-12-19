@@ -1,0 +1,4 @@
+Adds two Calc functions with live exchange rates from the UniRate API (https://unirateapi.com):
+=UNIRATE("USD"; "EUR") returns the current rate, =UNIRATECONVERT(100; "USD"; "JPY") converts an amount.
+170+ currencies. Needs a free API key: set it in Tools > Options > Advanced > Open Expert Configuration,
+search "com.unirateapi.calc", property ApiKey (or set the UNIRATE_API_KEY environment variable). Results are cached for 10 minutes.

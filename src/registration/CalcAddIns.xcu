@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<oor:component-data xmlns:oor="http://openoffice.org/2001/registry" xmlns:xs="http://www.w3.org/2001/XMLSchema"
+    oor:name="CalcAddIns" oor:package="org.openoffice.Office">
+  <node oor:name="AddInInfo">
+    <node oor:name="com.unirateapi.calc.UniRateImpl" oor:op="replace">
+      <node oor:name="AddInFunctions">
+        <node oor:name="unirate" oor:op="replace">
+          <prop oor:name="DisplayName"><value xml:lang="en-US">UNIRATE</value></prop>
+          <prop oor:name="Description"><value xml:lang="en-US">Current exchange rate: 1 unit of the source currency in the target currency (UniRate API).</value></prop>
+          <prop oor:name="Category"><value>Financial</value></prop>
+          <prop oor:name="CompatibilityName"><value xml:lang="en-US">UNIRATE</value></prop>
+          <node oor:name="Parameters">
+            <node oor:name="fromCurrency" oor:op="replace">
+              <prop oor:name="DisplayName"><value xml:lang="en-US">From</value></prop>
+              <prop oor:name="Description"><value xml:lang="en-US">Source currency code, e.g. "USD"</value></prop>
+            </node>
+            <node oor:name="toCurrency" oor:op="replace">
+              <prop oor:name="DisplayName"><value xml:lang="en-US">To</value></prop>
+              <prop oor:name="Description"><value xml:lang="en-US">Target currency code, e.g. "EUR"</value></prop>
+            </node>
+          </node>
+        </node>
+        <node oor:name="unirateconvert" oor:op="replace">
+          <prop oor:name="DisplayName"><value xml:lang="en-US">UNIRATECONVERT</value></prop>
+          <prop oor:name="Description"><value xml:lang="en-US">Converts an amount from one currency to another (UniRate API).</value></prop>
+          <prop oor:name="Category"><value>Financial</value></prop>
+          <prop oor:name="CompatibilityName"><value xml:lang="en-US">UNIRATECONVERT</value></prop>
+          <node oor:name="Parameters">
+            <node oor:name="amount" oor:op="replace">
+              <prop oor:name="DisplayName"><value xml:lang="en-US">Amount</value></prop>
+              <prop oor:name="Description"><value xml:lang="en-US">Amount to convert</value></prop>
+            </node>
+            <node oor:name="fromCurrency" oor:op="replace">
+              <prop oor:name="DisplayName"><value xml:lang="en-US">From</value></prop>
+              <prop oor:name="Description"><value xml:lang="en-US">Source currency code</value></prop>
+            </node>
+            <node oor:name="toCurrency" oor:op="replace">
+              <prop oor:name="DisplayName"><value xml:lang="en-US">To</value></prop>
+              <prop oor:name="Description"><value xml:lang="en-US">Target currency code</value></prop>
+            </node>
+          </node>
+        </node>
+      </node>
+    </node>
+  </node>
+</oor:component-data>

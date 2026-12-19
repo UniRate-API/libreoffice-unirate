@@ -1,0 +1,14 @@
+#ifndef __com_unirateapi_calc_XUniRate_idl__
+#define __com_unirateapi_calc_XUniRate_idl__
+
+#include <com/sun/star/uno/XInterface.idl>
+
+module com { module unirateapi { module calc {
+    interface XUniRate
+    {
+        double unirate( [in] string fromCurrency, [in] string toCurrency );
+        double unirateconvert( [in] double amount, [in] string fromCurrency, [in] string toCurrency );
+    };
+}; }; };
+
+#endif

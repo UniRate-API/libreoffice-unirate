@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<manifest:manifest xmlns:manifest="http://openoffice.org/2001/manifest">
+  <manifest:file-entry manifest:full-path="XUniRate.rdb" manifest:media-type="application/vnd.sun.star.uno-typelibrary;type=RDB"/>
+  <manifest:file-entry manifest:full-path="python/unirate_addin.py" manifest:media-type="application/vnd.sun.star.uno-component;type=Python"/>
+  <manifest:file-entry manifest:full-path="registration/Settings.xcs" manifest:media-type="application/vnd.sun.star.configuration-schema"/>
+  <manifest:file-entry manifest:full-path="registration/CalcAddIns.xcu" manifest:media-type="application/vnd.sun.star.configuration-data"/>
+</manifest:manifest>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<oor:component-schema xmlns:oor="http://openoffice.org/2001/registry" xmlns:xs="http://www.w3.org/2001/XMLSchema"
+    oor:name="Settings" oor:package="com.unirateapi.calc" xml:lang="en-US">
+  <component>
+    <group oor:name="General">
+      <prop oor:name="ApiKey" oor:type="xs:string">
+        <value></value>
+      </prop>
+    </group>
+  </component>
+</oor:component-schema>
